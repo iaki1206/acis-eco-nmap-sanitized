@@ -1,0 +1,55 @@
+# Enhanced ACIS Ultimate CLI - Python Dependencies
+# Advanced Cybersecurity Intelligence System
+
+# Core CLI and UI
+rich>=13.0.0                    # Beautiful CLI interface with colors, tables, progress bars
+click>=8.0.0                    # Command-line interface creation toolkit
+
+# Networking and Security
+scapy>=2.5.0                    # Advanced packet manipulation and network analysis
+python-nmap>=0.7.1              # Network discovery and security auditing
+netaddr>=0.8.0                  # Network address manipulation
+cryptography>=41.0.0            # Cryptographic recipes and primitives
+
+# Data Processing and Analysis
+pandas>=2.0.0                   # Data manipulation and analysis
+numpy>=1.24.0                   # Numerical computing
+matplotlib>=3.7.0               # Plotting and visualization
+networkx>=3.1                   # Network analysis and graph theory
+
+# Async and Concurrency
+asyncio-mqtt>=0.13.0            # MQTT client for IoT device communication
+aiohttp>=3.8.0                  # Async HTTP client/server framework
+websockets>=11.0.0              # WebSocket implementation
+
+# Machine Learning and AI
+scikit-learn>=1.3.0             # Machine learning library
+# tensorflow>=2.13.0              # Deep learning framework (optional)
+# torch>=2.0.0                    # PyTorch deep learning framework (optional)
+
+# Database and Storage
+# sqlite3                         # Built-in SQLite database (included in Python)
+# Note: sqlite3 is part of Python's standard library and should not be installed via pip.
+redis>=4.5.0                    # In-memory data structure store (optional)
+
+# Monitoring and Logging
+psutil>=5.9.0                   # System and process utilities
+loguru>=0.7.0                   # Advanced logging library
+
+# Development and Testing
+pytest>=7.4.0                   # Testing framework
+black>=23.0.0                   # Code formatter
+flake8>=6.0.0                   # Code linting
+
+# Optional Advanced Features
+# Uncomment if you want additional capabilities:
+
+# quantum-safe-cryptography>=1.0.0    # Post-quantum cryptography
+# blockchain>=1.4.4                   # Blockchain integration
+# opencv-python>=4.8.0                # Computer vision for advanced analysis
+# pycuda>=2022.2                      # GPU acceleration (requires CUDA)
+
+# Note: Some packages may require additional system dependencies:
+# - For scapy: sudo apt-get install python3-dev libpcap-dev
+# - For cryptography: sudo apt-get install build-essential libssl-dev libffi-dev
+# - For matplotlib: sudo apt-get install python3-tk

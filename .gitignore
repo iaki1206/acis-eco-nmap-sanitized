@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and outputs
+*.log
+eco_scans/
+scans/
+*.json
+status-snapshot.json
+
+# Local markers
+.eco_nmap_deployed.json
+.netscan_deployed.json
+
+# IDE
+.vscode/
+.idea/
