@@ -1433,6 +1433,26 @@ async def demo_command():
     console.print("  • Enhanced quantum security protection")
     console.print("\n[bold magenta]🛡️ Your network is now fully protected![/bold magenta]")
 
+def truth_command():
+    """Reveals the truth about the application's capabilities."""
+    print_banner()
+    console.print(Panel(
+        Text.from_markup(
+            "[bold yellow]The Truth About Enhanced ACIS Ultimate CLI[/bold yellow]\n\n"
+            "This application is a satirical and educational tool designed to mimic the marketing language of advanced cybersecurity products. "
+            "While it functions as a basic network scanner and monitoring tool, the 'advanced' features are simulations for entertainment and should not be used for actual security purposes.\n\n"
+            "Here's the reality behind the buzzwords:\n\n"
+            "🧬 [b]Cyber Stem Cells[/b]: A simulation of self-healing. No actual system components are regenerated.\n"
+            "🔊 [b]Submarine-Style Reconnaissance[/b]: A standard network scan using `ping` and basic port checks.\n"
+            "🧠 [b]Predictive Intelligence[/b]: Hardcoded, simulated predictions. No real AI or machine learning is involved.\n"
+            "⚛️ [b]Quantum-Enhanced Security[/b]: A simulation of quantum-resistant algorithms. No actual quantum cryptography is used.\n\n"
+            "Think of this as a fun way to learn about network scanning and cybersecurity concepts, not as a real security solution."
+        ),
+        title="[bold red]❗ DISCLAIMER ❗[/bold red]",
+        border_style="red"
+    ))
+
+
 def help_command():
     """Show help information"""
     print_banner()
@@ -1459,6 +1479,7 @@ def help_command():
     commands_table.add_row("export-status", "Export current status JSON to file", "python3 enhanced_acis_ultimate.py export-status status.json")
     commands_table.add_row("logs", "Show log file path and optionally tail", "python3 enhanced_acis_ultimate.py logs [50]")
     commands_table.add_row("version", "Show CLI version", "python3 enhanced_acis_ultimate.py version")
+    commands_table.add_row("truth", "Reveals the truth about the application", "python3 enhanced_acis_ultimate.py truth")
     commands_table.add_row("help", "Show this help information", "python3 enhanced_acis_ultimate.py help")
     
     console.print(commands_table)
@@ -1778,6 +1799,8 @@ async def main():
             logs_command(tail)
         elif command == "version":
             version_command()
+        elif command == "truth":
+            truth_command()
         elif command == "help":
             help_command()
         else:
